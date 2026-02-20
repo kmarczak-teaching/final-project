@@ -4,3 +4,10 @@ sqlalchemy
 psycopg2-binary
 jinja2
 python-dotenv
+prometheus-fastapi-instrumentator
+httpx
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+python-multipart
+pydantic[email]
